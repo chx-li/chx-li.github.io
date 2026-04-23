@@ -9,11 +9,9 @@ redirect_from:
 
 {% include base_path %}
 
-我是清华大学自动化系2022级硕博连读生，导师是[黄高](http://www.gaohuang.net/)副教授。当前，我正在开展具身智能在医疗领域的研究，合作伙伴包括[蒋昊峻](https://jianghaojun.github.io/)、[王腾](https://scholar.google.com.hk/citations?user=yHtp8lUAAAAJ&hl=en)和王荻文。
+我是清华大学自动化系2022级硕博连读生，导师是[黄高](http://www.gaohuang.net/)副教授。我非常有幸在[LeapLab](https://www.leaplab.ai)和黄老师的指导下开展机器人、具身智能与世界模型方面的工作。当前，我正在开展具身智能在医疗领域的研究，合作伙伴包括[蒋昊峻](https://jianghaojun.github.io/)、[王腾](https://scholar.google.com.hk/citations?user=yHtp8lUAAAAJ&hl=en)和王荻文。
 
-此前，我的硕士生导师是[梁斌](https://www.au.tsinghua.edu.cn/en/info/1096/3293.htm)教授和[芦维宁](https://www.bnrist.tsinghua.edu.cn/info/1220/3908.htm)副研究员。本科阶段，我在同济大学通信工程专业学习，导师是[陈启军](https://rail.tongji.edu.cn)教授和[王睿](https://see.tongji.edu.cn/info/1379/12428.htm)教授。
-
-我非常有幸在[LeapLab](https://www.leaplab.ai)和黄老师的指导下开展机器人与具身智能方向的工作。这涵盖感知、规划与控制的全过程系统。目前，我正在做自主心脏超声机器人。在硕士阶段，我也做过机器人集群与高速无人机等相关研究。
+此前，我曾在[梁斌](https://www.au.tsinghua.edu.cn/en/info/1096/3293.htm)教授和[芦维宁](https://www.bnrist.tsinghua.edu.cn/info/1220/3908.htm)副研究员的指导下开展机器人集群与高速无人机的相关研究。本科阶段，我在同济大学通信工程专业学习，导师是[陈启军](https://rail.tongji.edu.cn)教授和[王睿](https://see.tongji.edu.cn/info/1379/12428.htm)教授。
 
 ---
 ## 教育经历
@@ -29,11 +27,7 @@ redirect_from:
 
 
 [//]: # (## 科研项目)
-
-[//]: # (研究生期间参与项目包括具身智能医疗超声机器人、多机器人协同、微型无人机等。本人负责核心算法设计及工程部署。_项目均服务于国家重大战略需求。_)
-
-[//]: # ()
-[//]: # (本科期间担任国家大学生创新训练项目负责人，并参与了华为《基于分层强化学习的 VR 视频传输调度方法研究》等项目。)
+[//]: # (研究生期间参与项目包括具身智能超声机器人、多机器人集群协同、微型无人机等。本人负责核心算法设计及工程部署。_项目均服务于国家重大战略需求。_)
 
 
 ## 荣誉/奖励
@@ -67,6 +61,3 @@ redirect_from:
 - 2024-至今 &emsp; 清华大学研究生德育助理（新生助理）
 - 2023-2024 &emsp; 中国自动化学会清华大学学生分会**首任主席**
 - 2023-2024 &emsp; 清华大学自动化系研究生会**主席**
-- 2022-2024 &emsp; 清华大学自硕22**党支部书记**
-- 大学期间曾任：同济大学学生会学生综合素质发展中心部门负责人、班级团支书
-
