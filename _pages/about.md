@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a fourth-year M.Phil-Ph.D. transitioned student (doctoral stage) in the Department of Automation, Tsinghua University, supervised by [Prof. HUANG, Gao](http://www.gaohuang.net/) at [LeapLab](https://www.leaplab.ai). I am currently conducting research on embodied medical robots for ultrasonography, with lab members [Haojun Jiang](https://jianghaojun.github.io/), [Teng Wang](https://scholar.google.com.hk/citations?user=yHtp8lUAAAAJ&hl=en), and Diwen Wang.
+I am currently a fourth-year Ph.D. candidate (M.Phil-Ph.D. transitioned) in the Department of Automation, Tsinghua University, supervised by [Prof. HUANG, Gao](http://www.gaohuang.net/) at [LeapLab](https://www.leaplab.ai). I am currently conducting research on embodied medical robots for ultrasonography, with lab members [Haojun Jiang](https://jianghaojun.github.io/), [Teng Wang](https://scholar.google.com.hk/citations?user=yHtp8lUAAAAJ&hl=en), and Diwen Wang.
 
 Prior to that, I was supervised by [Prof. LIANG, Bin](https://www.au.tsinghua.edu.cn/en/info/1096/3293.htm) and [Dr. LU, Weining](https://www.bnrist.tsinghua.edu.cn/info/1220/3908.htm) in at Tsinghua University,
 and I received my Bachelor's degree at Tongji University, supervised by [Prof. CHEN, Qijun](https://rail.tongji.edu.cn) and [Prof. WANG, Rui](https://see.tongji.edu.cn/info/1379/12428.htm).
@@ -18,7 +18,7 @@ My research interests lie in robotics and embodied intelligence, which encompass
 ## Education
 **Department of Automation, Tsinghua University** &emsp; (Beijing, China)  
 _08/2022 - present_  
-Ph.D. Student in Control Science and Engineering  
+Ph.D. Candidate in Control Science and Engineering  
 GPA: 3.90/4.0
 
 **College of Electronic and Information Engineering, Tongji University**  &emsp; (Shanghai, China)  
