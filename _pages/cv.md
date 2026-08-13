@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-我是清华大学自动化系2022级硕博连读生，导师是[黄高](http://www.gaohuang.net/)副教授。我非常有幸在[LeapLab](https://www.leaplab.ai)和黄老师的指导下开展机器人、具身智能与世界模型方面的工作。当前，我正在开展具身智能在医疗领域的研究，合作伙伴包括[蒋昊峻](https://jianghaojun.github.io/)、[王腾](https://scholar.google.com.hk/citations?user=yHtp8lUAAAAJ&hl=en)和王荻文。
+我是清华大学自动化系2022级硕博连读生，导师是[黄高](http://www.gaohuang.net/)副教授。我非常有幸在[LeapLab](https://www.leaplab.ai)和黄老师的指导下开展机器人、具身智能与世界模型等方面的工作。当前，我正在开展具身智能在医疗超声领域的研究，合作者包括[蒋昊峻](https://jianghaojun.github.io/)、[王腾](https://scholar.google.com.hk/citations?user=yHtp8lUAAAAJ&hl=en)和王荻文。
 
 此前，我曾在[梁斌](https://www.au.tsinghua.edu.cn/en/info/1096/3293.htm)教授和[芦维宁](https://www.bnrist.tsinghua.edu.cn/info/1220/3908.htm)副研究员的指导下开展机器人集群与高速无人机的相关研究。本科阶段，我在同济大学通信工程专业学习，导师是[陈启军](https://rail.tongji.edu.cn)教授和[王睿](https://see.tongji.edu.cn/info/1379/12428.htm)教授。
 
@@ -61,5 +61,5 @@ _2018.08 - 2022.07_ &emsp; **同济大学电子与信息工程学院**  &emsp; �
 - 期刊审稿: &emsp; IEEE TIM, BMC Med. Res. Method., Comput. Methods Programs Biomed, ...
 - 会议审稿: &emsp; ICRA’25, IROS’25, IROS’24
 - 2024-至今 &emsp; 清华大学研究生德育助理（新生助理）
-- 2023-2024 &emsp; 中国自动化学会清华大学学生分会**首任主席**
-- 2023-2024 &emsp; 清华大学自动化系研究生会**主席**
+- 2023-2024 &emsp; 中国自动化学会清华大学学生分会首任主席
+- 2023-2024 &emsp; 清华大学自动化系研究生会主席
