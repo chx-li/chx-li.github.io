@@ -24,16 +24,16 @@ _2018.08 - 2022.07_ &emsp; **同济大学电子与信息工程学院**  &emsp; �
 通信工程 &emsp; GPA: 4.90/5.0
 
 
-## 论文发表
-[期刊/会议/专利请参考 **Publication page** 页面](https://chx-li.github.io/publications/)
-
-
 ## 项目及人才计划
 **中国科协“青年人才培育工程”（博士生专项）** &emsp; _2026 - 2028_  
 中国科学技术学会 (CAST)、中国自动化学会（CAA）
 
 **清华大学“探臻学者”项目**  &emsp; _2026 - 2028_  
 清华大学
+
+## 论文发表
+[期刊/会议/专利请参考 **Publication page** 页面](https://chx-li.github.io/publications/)
+
 
 
 [//]: # (## 科研项目)
