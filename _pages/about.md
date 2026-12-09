@@ -27,13 +27,20 @@ B.Eng. in Communication Engineering
 GPA: 4.90/5.0
 
 
+## Research Grants
+**Young Science and Technology Talent Cultivation Program, Doctoral Student Track** &emsp; _2026 - 2028_  
+China Association for Science and Technology (CAST)
+
+**T+Z Scholarship Scientific Research Program**  &emsp; _2026 - 2028_  
+Tsinghua University
+
+
 ## Publications
 [Please visit my **Publication page** for details.](https://chx-li.github.io/publications/)
 
 
 ## Honours & Scholarships
 - 2025 &emsp; **China National Scholarship** for Doctoral Students
-- 2025 &emsp; Talent Development Program (Graduate Students), Chinese Association of Automation
 - 2024 &emsp; Comprehensive Excellence Scholarship **(First Class)**, Outstanding Student Leader, Tsinghua University
 - 2023 &emsp; Comprehensive Excellence Scholarship, Outstanding Student, Tsinghua University
 - 2022 &emsp; The Pursuit of Excellence Award Nomination, Tongji University **(追求卓越提名奖, highest honor)**
@@ -55,8 +62,8 @@ GPA: 4.90/5.0
 
 
 ## Social Services
-- Journal Reviewer: &emsp; IEEE TIM, BMC Med. Res. Method., Comput. Methods Programs Biomed, ...
-- Conference Reviewer: &emsp; ICRA’25, IROS’25, IROS’24
+- Journal Reviewer: &emsp; IEEE T-ASE, T-MI, T-IM, J-BHI, ...
+- Conference Reviewer: &emsp; ICRA, IROS, CVPR, ...
 - 2024-Present &emsp; Teaching Assistant for freshman class, Tsinghua University
 - 2023-2024 &emsp; 1st President of Chinese Association of Automation (CAA) Tsinghua Student Branch
 - 2023-2024 &emsp; 20th President of the Graduate Union, Department of Automation, Tsinghua University

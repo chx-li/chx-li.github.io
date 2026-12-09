@@ -12,13 +12,17 @@ author_profile: true
 You can also find my articles on <u><a href="https://scholar.google.com.hk/citations?user=ojhRrPwAAAAJ">my Google Scholar profile</a>.</u>.
 
 ## Under Review
-1. Haojun Jiang# , Teng Wang# , **Chenxi Li**# , Diwen Wang# , Yujiao Deng# , Yulin Wang , Xiangjie Yan , Renping Zhou , Yang Yue , Ning Jia , Yu Sun , Meng Li , Shaqi Luo , Zhenguo Sun , Guocai Yao , Junxuan Yu , Jiongtong Hu , Yukun Luo , Lin Li , Dan Zhao , Rui Li , Jiaming Tan , Pan Liu , Xiang Li , Xin Yang , Wufeng Xue , Gang Wang , Shiji Song , Kunlun He , Zibin Wu, Gao Huang "	EchoBot: End-to-end Generalizable Robotic Echocardiography via an Implicit Cardiac World Model", submitted to **_Nature_**, 2026
+1. Haojun Jiang# , Teng Wang# , **Chenxi Li**# , Diwen Wang# , Yujiao Deng# , Yulin Wang , Xiangjie Yan , Renping Zhou , Yang Yue , Ning Jia , Yu Sun , Meng Li , Shaqi Luo , Zhenguo Sun , Guocai Yao , Junxuan Yu , Jiongtong Hu , Yukun Luo , Lin Li , Dan Zhao , Rui Li , Jiaming Tan , Pan Liu , Xiang Li , Xin Yang , Wufeng Xue , Gang Wang , Shiji Song , Kunlun He , Zibin Wu, Gao Huang, "	EchoBot: End-to-end Generalizable Robotic Echocardiography via an Implicit Cardiac World Model", **_Nature_** under revision, 2026
 
-1. **Chenxi Li**#, Yihang Tang, Haojun Jiang, Teng Wang, Diwen Wang, Jie Chen, Gang Wang, Gao Huang, "EchoStandard: Echocardiographic Acquisition Quality Assessment via Structure-Aware Pretraining and Expert-Preference Alignment", submitted to IEEE Transactions on Medical Imaging **_(TMI)_**, 2026
+1. **Chenxi Li**#, Yihang Tang, Haojun Jiang, Teng Wang, Diwen Wang, Jie Chen, Gang Wang, Gao Huang, "EchoStandard: Echocardiographic Acquisition Quality Assessment via Structure-Aware Pretraining and Expert-Preference Alignment", 2026. (Paper, code, model weights will be released soon.)
+
+1. **Chenxi Li**#, Yuting Cheng, Diwen Wang, Teng Wang, Yihang Tang, Haojun Jiang, Gao Huang, "EchoKinet: A Latent World Model for Cardiac Dynamics from Echocardiography", 2026
+
+2. Junming Zhao#, Shi Sheng#, Jiacheng You, **Chenxi Li**, Bowen Hu, Chengbo Yuan, Yingdong Hu, Weirui Ye, Yang Gao, "Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models", 2026. [[Paper](https://arxiv.org/abs/2611.41351)][[Project](https://e2ewam.github.io/)]
 
 
 ## Peer Reviewed Papers
-1. **Chenxi Li**#, Weining Lu, Qingquan Lin, Litong Meng, Haolu Li, Bin Liang, "Nav-SCOPE: Swarm Robot Cooperative Perception and Coordinated Navigation," _IEEE Transactions on Automation Science and Engineering **(T-ASE)**_ , 2025. [[Publisher](https://ieeexplore.ieee.org/document/11145089)] [[Paper](https://arxiv.org/abs/2409.10049v2)] Transferred and presented in **_ICRA_** 2026.
+1. **Chenxi Li**#, Weining Lu, Qingquan Lin, Litong Meng, Haolu Li, Bin Liang, "Nav-SCOPE: Swarm Robot Cooperative Perception and Coordinated Navigation," _IEEE Transactions on Automation Science and Engineering **(T-ASE)**_ , 2025. [[Paper](https://ieeexplore.ieee.org/document/11145089)] Transferred and presented in **_ICRA_** 2026.
 1. **Chenxi Li**#, Weining Lu, Zhihao Ma, Litong Meng, Bin Liang, "Highly Efficient Observation Process based on FFT Filtering for Robot Swarm Collaborative Navigation in Unknown Environments", _IEEE/RSJ International Conference on Intelligent Robots and Systems **(IROS)**_, 2024. [[Paper](https://ieeexplore.ieee.org/document/10801770)]
 1. Teng Wang#, Haojun Jiang#, **Chenxi Li**, Diwen Wang, Yihang Tang, Zhenguo Sun, Yujiao Deng, Shiji Song, Gao Huang, "UltraStar: Semantic-Aware Star Graph Modeling for Echocardiography Navigation,"  The Medical Image Computing and Computer Assisted Intervention **_(MICCAI)_**, 2026. [[Paper](https://arxiv.org/abs/2603.01461)]
 1. Weining Lu#, Qingquan Lin#, Litong Meng, **Chenxi Li**, Bin Liang, "Collaborative Navigation of Multiple Autonomous Mobile Robots via Geometric Graph Neural Network" _IEEE Transactions on Industrial Electronics **(T-IE)**_, 2025. [[Paper](https://ieeexplore.ieee.org/document/11045143/)]
