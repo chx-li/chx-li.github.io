@@ -28,11 +28,16 @@ GPA: 4.90/5.0
 
 
 ## Research Grants
-**Young Science and Technology Talent Cultivation Program, Doctoral Student Track** &emsp; _2026 - 2028_  
-China Association for Science and Technology (CAST)
+**NSFC Young Student Basic Research Program (Doctoral Students)** &emsp; _2026 - 2028_  
+National Natural Science Foundation of China  
+Principal investigator
+
+**Young Science and Technology Talent Cultivation Program** &emsp; _2026 - 2028_  
+China Association for Science and Technology (CAST)  
 
 **T+Z Scholarship Scientific Research Program**  &emsp; _2026 - 2028_  
 Tsinghua University
+Principal investigator
 
 
 ## Publications
