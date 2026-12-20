@@ -45,6 +45,7 @@ Principal investigator
 
 
 ## Honours & Scholarships
+- 2026 &emsp; Tencent Scholarship, Tencent & Tsinghua University
 - 2025 &emsp; **China National Scholarship** for Doctoral Students
 - 2024 &emsp; Comprehensive Excellence Scholarship **(First Class)**, Outstanding Student Leader, Tsinghua University
 - 2023 &emsp; Comprehensive Excellence Scholarship, Outstanding Student, Tsinghua University
